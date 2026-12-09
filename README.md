@@ -1,6 +1,5 @@
 # TEST
 ## *NOTES*
-
 -the whole installer, uninstaller and coding made by Duck ai model mistrall small 4
 
 -the themes made by me
