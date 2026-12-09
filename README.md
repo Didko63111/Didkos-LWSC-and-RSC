@@ -10,7 +10,14 @@
 
 **-If you find any issues, contact me**
 
-**-Feel free to use this as a base
+**-In the files you can find:
+  -Lively wallpaper installer
+  -Rainmeter installer
+  -Rainmeter Mond skin installer
+  -Installer.bat
+  -Uninstaller.bat**
+
+**-Feel free to use this as a base*
 ## *TUTORIAL*
 ### *INSTALL*
 **1.** Find Install.bat file and open it
