@@ -18,14 +18,18 @@
 - `Uninstaller.bat`
 
 **-Feel free to use this as a base**
-## *TUTORIAL*
-### *INSTALL*
-**1.** Find Install.bat file and open it
-**2.** Choose the type of install
-**3.** Accept the install
-**4.** Done!
 
-### *UNINSTALL*
-**1.** Find Uninstall.bat and open it
-**2.** Accept the uninstall
-**3.** Done!
+## TUTORIAL
+
+### INSTALL
+
+1. Find the `Install.bat` file and open it.
+2. Choose the type of install.
+3. Accept the install.
+4. Done!
+
+### UNINSTALL
+
+1. Find `Uninstall.bat` and open it.
+2. Accept the uninstall.
+3. Done!
