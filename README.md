@@ -1,5 +1,5 @@
 # TEST
-## **NOTES**
+## *NOTES*
 
 -the whole installer, uninstaller and coding made by Duck ai model mistrall small 4
 
@@ -9,4 +9,4 @@
 
 **-RSC will ONLY work if it has the theme called mond, the skin file in in Installer folder**
 
-## **TUTORIAL**
+## *TUTORIAL*
