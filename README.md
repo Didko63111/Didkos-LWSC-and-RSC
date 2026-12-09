@@ -17,7 +17,7 @@
   -Installer.bat
   -Uninstaller.bat**
 
-**-Feel free to use this as a base*
+**-Feel free to use this as a base**
 ## *TUTORIAL*
 ### *INSTALL*
 **1.** Find Install.bat file and open it
